@@ -5,7 +5,7 @@
     python cli.py data/task_fib --method winnowing -n 3 --threshold 0.25 --csv report.csv
     python eval/generate.py      # синтетические копии
     python eval/evaluate.py      # P/R/F1, отложенная задача, график eval/f1.png
-    python -m pytest             # 143 теста; те же запускает GitHub Actions
+    python -m pytest             # 147 тестов; те же запускает GitHub Actions
 
 Методы: `baseline` (difflib), `tfidf`, `winnowing`, `copydetect` (готовая библиотека для сравнения).
 
